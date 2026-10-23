@@ -1,6 +1,31 @@
-# Intro
+#  Introducation
 
-Intro
+Hi, I'm Tariq El Bouhali
+
+I'm a software developer and software engineering student at 1337 Coding School (42 Network), Morocco, where I work on challenging, project-based programming projects that strengthen my problem-solving skills and understanding of computer science.
+
+I have hands-on professional experience as a Full-Stack Developer Intern at AxiGeo, where I contributed to the development of an ERP web application, implementing features for business operations, authentication, notifications, expense tracking, and project management.
+
+My technical interests span software engineering, systems programming, backend development, and DevOps. I enjoy understanding how things work under the hood, building practical solutions to real-world problems, and continuously improving the quality, reliability, and security of the software I develop.
+
+🚀 What I'm Working Toward
+
+Software Engineering: Building reliable, maintainable applications with C, C++, JavaScript, React, Node.js, Express.js, and MongoDB.
+
+DevOps & Cloud: Developing my skills in Docker, Ansible, Terraform, and infrastructure automation.
+
+Computer Science: Deepening my knowledge of algorithms, data structures, and systems programming through the 42 curriculum.
+
+Long-Term Goal: Progressing toward becoming a Computer Architect, with a strong foundation in software engineering and infrastructure.
+
+I'm a curious, persistent, and analytical learner who values collaboration, knowledge sharing, and continuous improvement. I'm always looking for opportunities to contribute to meaningful projects, learn from experienced developers, and turn ideas into working solutions.
+
+Feel free to explore my repositories to discover my projects, learning journey, and approach to software development.
+
+
+
+### Outro: I'm also a funny person, and here's how I like to describe myself.
+
 
 👩‍💻: Hello.
 
