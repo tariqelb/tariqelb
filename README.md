@@ -80,5 +80,5 @@ Tech stack : React , nodejs, Expressjs, Mongodb, Tailwind, RestApi
 # Current situation :
 #### Open for full-time/part-time/remote job or internship 
 
-# Last but not least my email address:
+# Lets contact:
 tariqelbouhali039@gmail.com
