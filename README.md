@@ -100,6 +100,8 @@ Project on progress , here is a demo:
 [Repository](https://github.com/tariqelb/multi-services)  
 
 
+[walkthrough video](https://youtu.be/8gUbMvKWrqc)
+
 Tech stack : React , nodejs, Expressjs, Mongodb, Tailwind, RestApi  
 
 # Current situation :
