@@ -102,6 +102,8 @@ Project on progress , here is a demo:
 
 [walkthrough video](https://youtu.be/8gUbMvKWrqc)
 
+[walkthrough video v2](https://youtu.be/ioozsMQPnao?feature=shared)
+
 Tech stack : React , nodejs, Expressjs, Mongodb, Tailwind, RestApi  
 
 # Current situation :
