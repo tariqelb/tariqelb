@@ -99,6 +99,10 @@ Project on progress , here is a demo:
 
 [Repository](https://github.com/tariqelb/multi-services)  
 
+[web application](https://multi-services-frontend.vercel.app)
+
+account for testing: aga.nichan@gmail.com 
+password: user3Pass
 
 [walkthrough video](https://youtu.be/8gUbMvKWrqc)
 
