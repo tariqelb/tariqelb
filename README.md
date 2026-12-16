@@ -1,117 +1,82 @@
-#  Introducation
+# Hi, I'm Tariq 👋
 
-Hi, I'm Tariq El Bouhali
+**Full-Stack Developer** · Agadir, Morocco 🇲🇦
+Open to **full-time, part-time, remote roles and internships**
 
-I'm a software developer and software engineering student at 1337 Coding School (42 Network), Morocco, where I work on challenging, project-based programming projects that strengthen my problem-solving skills and understanding of computer science.
+I build web applications end to end, from the database and REST API to the React interface people actually click on. I trained at **1337 Coding School (42 Network)**, where I reached **Level 17.41 (Advanced Developer)**, and I've shipped real features as a full-stack intern on a production ERP system.
 
-I have hands-on professional experience as a Full-Stack Developer Intern at AxiGeo, where I contributed to the development of an ERP web application, implementing features for business operations, authentication, notifications, expense tracking, and project management.
-
-My technical interests span software engineering, systems programming, backend development, and DevOps. I enjoy understanding how things work under the hood, building practical solutions to real-world problems, and continuously improving the quality, reliability, and security of the software I develop.
-
-🚀 What I'm Working Toward
-
-Software Engineering: Building reliable, maintainable applications with C, C++, JavaScript, React, Node.js, Express.js, and MongoDB.
-
-DevOps & Cloud: Developing my skills in Docker, Ansible, Terraform, and infrastructure automation.
-
-Computer Science: Deepening my knowledge of algorithms, data structures, and systems programming through the 42 curriculum.
-
-Long-Term Goal: Progressing toward becoming a Computer Architect, with a strong foundation in software engineering and infrastructure.
-
-I'm a curious, persistent, and analytical learner who values collaboration, knowledge sharing, and continuous improvement. I'm always looking for opportunities to contribute to meaningful projects, learn from experienced developers, and turn ideas into working solutions.
-
-Feel free to explore my repositories to discover my projects, learning journey, and approach to software development.
-
-
-
-### Outro: I'm also a funny person, and here's how I like to describe myself.
-
-
-👩‍💻: Hello.
-
-🤵: Hi, how are you?
-
-👩‍💻: Fine, thanks. I hope you're doing well.
-
-🤵: Who are you?
-
-👩‍💻: Did you see the profile picture on the left?
-
-🤵: Yep.
-
-👩‍💻: That's me, Tariq El Bouhali.
-
-🤵: And?
-
-👩‍💻: I am an artist and painter, businessman, topographer, and software developer. I'm currently pursuing my studies at 1337 Coding School.
-
-🤵: Interesting. Can you tell us about your technical skills?
-
-👩‍💻: Check the links below. Everything you need is there. Although, I can tell you a little about my soft skills: I'm a problem solver with strong critical thinking. I'm passionate about what I do, and I have a lot of perseverance.
-
-🤵🏻: can you prove that you are a problem solver 😏
-
-👩‍💻: Yep , read that discussion about a new real estate application that face content problem, you will find my solution there 😌
-[Solution](https://drive.google.com/file/d/1xfSKgSwyoTLgcgZRpepdVzrVEpEC4Fgc/view?usp=drivesdk)
-
-🤵: How can we reach you?
-
-👩‍💻: The easy and correct way? Through my email address. Just send me an email.
-
-🤵: Thank you for your time.
-
-👩‍💻: You're welcome.
-
-# Software developer
+Before I wrote code, I worked as a **topographic surveyor**. Measuring land taught me to be precise, to check my work twice, and to care about the small details nobody notices until they're wrong. I still work that way.
 
 [![tel-bouh's 42 stats](https://badge.mediaplus.ma/greenbinary/tel-bouh?UM6P=off)](https://github.com/oakoudad/badge42)
 
-# The 42 certificate titles are attributed as follow:
-  #### From level 9  to 12.99 : Junoir Developer 
-  #### From level 13 to 15.99 : Developer
-  #### From level 16 to 18.99 : Advanced Developer
-  #### From level 19 to 20.99 : computer Scientist
-  #### From level 21 to 21+   : Computer Architect
+---
 
-  #### Current reached level : 17.41 Advanced developer  
+## 🛠 Tech Stack
 
-  
-# Resume
-[Resume](https://drive.google.com/file/d/14FVro4bTKHH6TbQWh_W2X55ZMgxtgh83/view?usp=sharing)
+| Area | Tools |
+|---|---|
+| **Frontend** | React, JavaScript, HTML, CSS, Tailwind |
+| **Backend** | Node.js, Express.js, REST APIs, MongoDB |
+| **Languages** | C, C++, JavaScript, Python, Bash |
+| **DevOps** | Docker, Ansible, Terraform, Git |
 
-[Cursus](https://drive.google.com/file/d/1jfJszjh0sx3dxbRES4tiESJ7dh8feg_z/view?usp=sharing)
+---
 
-[First internship video](https://www.youtube.com/watch?v=f3Ze3jzgYpg)
+## 💼 Experience
 
-[Internship report](https://drive.google.com/file/d/141AH7dwm_1sJ2PQazGFrnmF27b0cSjvx/view?usp=sharing)
+### Full-Stack Developer Intern · AxiGeo, Marrakech
+*May 2024 to October 2024*
 
-#  Suppervisor feedback on first 6 month internship
-  [Mid feedback](https://drive.google.com/file/d/1Aeed_NCf0ESS0CcDa5YXaGRFou-2BxE6/view?usp=sharing)  
-  
-  [Final feedback](https://drive.google.com/file/d/14duXLcF1fnu-tqWzR56JUztuGpPn8wsq/view?usp=sharing)
+I worked on an ERP web application the company uses to run its day-to-day operations. My work covered:
 
-# Future Project :
-### Multi-servives application 
-[Idea-concept](https://drive.google.com/file/d/1xY59LE-e-XyJqOdwagGAb-VBKTduJUaH/view?usp=drivesdk)
+- **Authentication**: secure login and user access
+- **Notifications**: keeping users informed of important events
+- **Expense tracking**: recording and following business spending
+- **Project management**: organizing projects and tasks
 
-Project on progress , here is a demo:  
+📄 [Internship report](https://drive.google.com/file/d/141AH7dwm_1sJ2PQazGFrnmF27b0cSjvx/view?usp=sharing) · 🎥 [Internship video](https://www.youtube.com/watch?v=f3Ze3jzgYpg)
+💬 Supervisor feedback: [mid-internship](https://drive.google.com/file/d/1Aeed_NCf0ESS0CcDa5YXaGRFou-2BxE6/view?usp=sharing) · [final](https://drive.google.com/file/d/14duXLcF1fnu-tqWzR56JUztuGpPn8wsq/view?usp=sharing)
 
+---
 
-[Repository](https://github.com/tariqelb/multi-services)  
+## 🚀 Featured Project: MultiServices
 
-[web application](https://multi-services-frontend.vercel.app)
+A platform that brings many everyday services into one app. I'm designing and building it on my own, end to end. It's still in active development, and a **Taxi Driver** feature is in progress right now.
 
-account for testing: aga.nichan@gmail.com 
-password: user3Pass
+**Stack:** React · Node.js · Express.js · MongoDB · Tailwind · REST API
 
-[walkthrough video](https://youtu.be/8gUbMvKWrqc)
+🌐 [Live demo](https://multi-services-frontend.vercel.app) · 💻 [Repository](https://github.com/tariqelb/multi-services) · 💡 [Concept](https://drive.google.com/file/d/1xY59LE-e-XyJqOdwagGAb-VBKTduJUaH/view?usp=drivesdk)
+🎥 Walkthrough: [v1](https://youtu.be/8gUbMvKWrqc) · [v2](https://youtu.be/ioozsMQPnao)
 
-[walkthrough video v2](https://youtu.be/ioozsMQPnao?feature=shared)
+> **Want to try it?** Log in with the demo account
+> Email: `aga.nichan@gmail.com` · Password: `user3Pass`
 
-Tech stack : React , nodejs, Expressjs, Mongodb, Tailwind, RestApi  
+---
 
-# Current situation :
-#### Open for full-time/part-time/remote job or internship 
+## 🧩 How I Solve Problems
 
-# Lets contact:
-tariqelbouhali039@gmail.com
+A new real-estate app was struggling with a content problem. I joined the discussion and proposed a solution. Here's how I approached it:
+👉 [Read my solution](https://drive.google.com/file/d/1xfSKgSwyoTLgcgZRpepdVzrVEpEC4Fgc/view?usp=drivesdk)
+
+---
+
+## 🎓 Education
+
+- **1337 Coding School (42 Network)**: Software Engineering, Advanced Developer (Level 17.41). A peer-to-peer, project-based program with no teachers and no lectures, just hard problems and code reviews.
+- **Specialized Technician Diploma in Topography**
+
+📎 [Resume](https://drive.google.com/file/d/14FVro4bTKHH6TbQWh_W2X55ZMgxtgh83/view?usp=sharing) · [1337 curriculum](https://drive.google.com/file/d/1jfJszjh0sx3dxbRES4tiESJ7dh8feg_z/view?usp=sharing)
+
+---
+
+## 🙂 A Bit More About Me
+
+I'm curious, persistent, and I like knowing how things work under the hood. I've been a painter, a surveyor, and I've run a small business, so I'm used to learning fast and wearing different hats. I also take my work seriously, but not myself. Good teams laugh.
+
+---
+
+## 📫 Let's Talk
+
+The fastest way to reach me is email. I usually reply within a day.
+
+✉️ **tariqelbouhali039@gmail.com**
